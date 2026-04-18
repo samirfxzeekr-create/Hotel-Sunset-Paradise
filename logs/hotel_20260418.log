@@ -1,0 +1,36 @@
+2026-04-18 14:19:13 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-18 14:19:14 | INFO | Base de datos conectada correctamente
+2026-04-18 14:19:14 | INFO | HotelService inicializado correctamente
+2026-04-18 14:19:14 | INFO | Habitación 101 agregada exitosamente
+2026-04-18 14:19:14 | INFO | Habitación 102 agregada exitosamente
+2026-04-18 14:19:14 | INFO | Habitación 103 agregada exitosamente
+2026-04-18 14:23:10 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-18 14:23:11 | INFO | Base de datos conectada correctamente
+2026-04-18 14:23:11 | INFO | HotelService inicializado correctamente
+2026-04-18 14:23:11 | WARNING | Habitación 101 ya existe
+2026-04-18 14:23:11 | WARNING | Habitación 102 ya existe
+2026-04-18 14:23:11 | WARNING | Habitación 103 ya existe
+2026-04-18 14:31:48 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-18 14:31:48 | INFO | Base de datos conectada correctamente
+2026-04-18 14:31:48 | INFO | HotelService inicializado correctamente
+2026-04-18 14:31:48 | WARNING | Habitación 101 ya existe
+2026-04-18 14:31:48 | WARNING | Habitación 102 ya existe
+2026-04-18 14:31:48 | WARNING | Habitación 103 ya existe
+2026-04-18 15:08:29 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-18 15:08:29 | INFO | Base de datos conectada correctamente
+2026-04-18 15:08:29 | INFO | HotelService inicializado correctamente
+2026-04-18 15:08:29 | WARNING | Habitación 101 ya existe
+2026-04-18 15:08:29 | WARNING | Habitación 102 ya existe
+2026-04-18 15:08:29 | WARNING | Habitación 103 ya existe
+2026-04-18 15:26:20 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-18 15:26:21 | INFO | Base de datos conectada correctamente
+2026-04-18 15:26:21 | INFO | HotelService inicializado correctamente
+2026-04-18 15:26:21 | WARNING | Habitación 101 ya existe
+2026-04-18 15:26:21 | WARNING | Habitación 102 ya existe
+2026-04-18 15:26:21 | WARNING | Habitación 103 ya existe
+2026-04-18 15:29:31 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-18 15:29:31 | INFO | Base de datos conectada correctamente
+2026-04-18 15:29:31 | INFO | HotelService inicializado correctamente
+2026-04-18 15:29:31 | INFO | Habitación 101 agregada exitosamente
+2026-04-18 15:29:31 | INFO | Habitación 102 agregada exitosamente
+2026-04-18 15:29:31 | INFO | Habitación 103 agregada exitosamente
