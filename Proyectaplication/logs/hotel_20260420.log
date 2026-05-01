@@ -1,0 +1,551 @@
+2026-04-20 16:52:50 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 16:52:59 | INFO | Base de datos conectada correctamente
+2026-04-20 16:52:59 | INFO | HotelService inicializado correctamente
+2026-04-20 16:52:59 | INFO | Habitación 201 agregada exitosamente
+2026-04-20 16:52:59 | INFO | Habitación 202 agregada exitosamente
+2026-04-20 16:52:59 | INFO | Habitación 203 agregada exitosamente
+2026-04-20 16:53:06 | INFO | Base de datos conectada correctamente
+2026-04-20 16:53:06 | INFO | HotelService inicializado correctamente
+2026-04-20 16:53:08 | INFO | Base de datos conectada correctamente
+2026-04-20 16:53:08 | INFO | HotelService inicializado correctamente
+2026-04-20 16:53:08 | INFO | Huésped registrado: HSP-902B0910 - Flujo Completo
+2026-04-20 16:53:08 | INFO | Base de datos conectada correctamente
+2026-04-20 16:53:08 | INFO | HotelService inicializado correctamente
+2026-04-20 16:53:08 | INFO | Habitación 99 agregada exitosamente
+2026-04-20 16:53:09 | INFO | Base de datos conectada correctamente
+2026-04-20 16:53:09 | INFO | HotelService inicializado correctamente
+2026-04-20 16:53:09 | WARNING | Habitación 201 ya existe
+2026-04-20 16:53:09 | INFO | Base de datos conectada correctamente
+2026-04-20 16:53:09 | INFO | HotelService inicializado correctamente
+2026-04-20 16:53:09 | INFO | Huésped registrado: HSP-BBC87491 - Juan Perez
+2026-04-20 16:53:09 | INFO | Base de datos conectada correctamente
+2026-04-20 16:53:09 | INFO | HotelService inicializado correctamente
+2026-04-20 16:53:09 | WARNING | Intento de registrar huésped sin nombre
+2026-04-20 16:53:09 | INFO | Base de datos conectada correctamente
+2026-04-20 16:53:09 | INFO | HotelService inicializado correctamente
+2026-04-20 16:53:09 | ERROR | Error registrando huésped: UNIQUE constraint failed: huespedes.documento
+2026-04-20 16:53:09 | WARNING | Check-in fallido: huésped HSP-372B142E no existe
+2026-04-20 16:53:09 | INFO | Base de datos conectada correctamente
+2026-04-20 16:53:09 | INFO | HotelService inicializado correctamente
+2026-04-20 16:53:09 | WARNING | Check-in fallido: huésped HSP-INEXISTENTE no existe
+2026-04-20 16:53:09 | INFO | Base de datos conectada correctamente
+2026-04-20 16:53:09 | INFO | HotelService inicializado correctamente
+2026-04-20 16:53:15 | ERROR | Error registrando huésped: database is locked
+2026-04-20 16:53:15 | WARNING | Check-in fallido: huésped HSP-2B1F46A2 no existe
+2026-04-20 16:53:15 | ERROR | Error registrando huésped: database is locked
+2026-04-20 16:53:15 | WARNING | Check-in fallido: huésped HSP-3346E10F no existe
+2026-04-20 16:53:15 | INFO | Base de datos conectada correctamente
+2026-04-20 16:53:15 | INFO | HotelService inicializado correctamente
+2026-04-20 16:53:21 | ERROR | Error registrando huésped: database is locked
+2026-04-20 16:53:21 | WARNING | Check-in fallido: huésped HSP-1AF6BF15 no existe
+2026-04-20 16:53:21 | WARNING | Check-out fallido: habitación 201 no está ocupada
+2026-04-20 16:53:21 | INFO | Base de datos conectada correctamente
+2026-04-20 16:53:21 | INFO | HotelService inicializado correctamente
+2026-04-20 16:53:21 | WARNING | Check-out fallido: habitación 999 no está ocupada
+2026-04-20 16:53:21 | INFO | Base de datos conectada correctamente
+2026-04-20 16:53:21 | INFO | HotelService inicializado correctamente
+2026-04-20 16:53:21 | INFO | Base de datos conectada correctamente
+2026-04-20 16:53:21 | INFO | HotelService inicializado correctamente
+2026-04-20 16:53:27 | ERROR | Error registrando huésped: database is locked
+2026-04-20 16:53:27 | WARNING | Check-in fallido: huésped HSP-928F0140 no existe
+2026-04-20 17:05:17 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:05:18 | INFO | Base de datos conectada correctamente
+2026-04-20 17:05:18 | INFO | HotelService inicializado correctamente
+2026-04-20 17:05:19 | INFO | Base de datos conectada correctamente
+2026-04-20 17:05:19 | INFO | HotelService inicializado correctamente
+2026-04-20 17:05:19 | ERROR | Error registrando huésped: UNIQUE constraint failed: huespedes.documento
+2026-04-20 17:05:20 | INFO | Base de datos conectada correctamente
+2026-04-20 17:05:20 | INFO | HotelService inicializado correctamente
+2026-04-20 17:05:20 | WARNING | Habitación 99 ya existe
+2026-04-20 17:05:20 | INFO | Base de datos conectada correctamente
+2026-04-20 17:05:20 | INFO | HotelService inicializado correctamente
+2026-04-20 17:05:26 | ERROR | Error registrando huésped: database is locked
+2026-04-20 17:05:26 | INFO | Base de datos conectada correctamente
+2026-04-20 17:05:26 | INFO | HotelService inicializado correctamente
+2026-04-20 17:05:32 | ERROR | Error registrando huésped: database is locked
+2026-04-20 17:05:32 | WARNING | Check-in fallido: huésped HSP-C51F88F3 no existe
+2026-04-20 17:05:32 | INFO | Base de datos conectada correctamente
+2026-04-20 17:05:32 | INFO | HotelService inicializado correctamente
+2026-04-20 17:05:38 | ERROR | Error registrando huésped: database is locked
+2026-04-20 17:05:38 | WARNING | Check-in fallido: huésped HSP-F2673C73 no existe
+2026-04-20 17:05:38 | WARNING | Check-out fallido: habitación 101 no está ocupada
+2026-04-20 17:05:38 | INFO | Base de datos conectada correctamente
+2026-04-20 17:05:38 | INFO | HotelService inicializado correctamente
+2026-04-20 17:05:38 | INFO | Base de datos conectada correctamente
+2026-04-20 17:05:38 | INFO | HotelService inicializado correctamente
+2026-04-20 17:05:44 | ERROR | Error registrando huésped: database is locked
+2026-04-20 17:05:44 | WARNING | Check-in fallido: huésped HSP-78B7FDAA no existe
+2026-04-20 17:06:58 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:07:16 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:07:26 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:07:41 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:08:28 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:08:28 | INFO | Base de datos conectada correctamente
+2026-04-20 17:08:28 | INFO | Base de datos conectada correctamente
+2026-04-20 17:08:28 | INFO | HotelService inicializado correctamente
+2026-04-20 17:08:28 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:08:28 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:08:28 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:08:31 | INFO | Base de datos conectada correctamente
+2026-04-20 17:08:31 | INFO | Base de datos conectada correctamente
+2026-04-20 17:08:31 | INFO | HotelService inicializado correctamente
+2026-04-20 17:08:31 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:08:31 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:08:31 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:08:31 | INFO | Huésped registrado: HSP-68D4CF50 - Flujo Completo
+2026-04-20 17:08:36 | INFO | Check-in exitoso - Reserva: RES-562455BB | Hab: 101 | Huésped: HSP-68D4CF50
+2026-04-20 17:08:39 | INFO | Check-out exitoso - Factura: FAC-A22375AC | Hab: 101
+2026-04-20 17:08:41 | INFO | Base de datos conectada correctamente
+2026-04-20 17:08:41 | INFO | Base de datos conectada correctamente
+2026-04-20 17:08:41 | INFO | HotelService inicializado correctamente
+2026-04-20 17:08:41 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:08:41 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:08:41 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:08:41 | INFO | Habitación 99 agregada exitosamente
+2026-04-20 17:08:41 | INFO | Base de datos conectada correctamente
+2026-04-20 17:08:41 | INFO | Base de datos conectada correctamente
+2026-04-20 17:08:41 | INFO | HotelService inicializado correctamente
+2026-04-20 17:08:41 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:08:41 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:08:41 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:08:41 | INFO | Huésped registrado: HSP-EEBEF19D - Integra Test
+2026-04-20 17:08:42 | INFO | Check-in exitoso - Reserva: RES-7BA455D6 | Hab: 101 | Huésped: HSP-EEBEF19D
+2026-04-20 17:08:42 | INFO | Check-out exitoso - Factura: FAC-6E325758 | Hab: 101
+2026-04-20 17:11:47 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:12:17 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:12:17 | INFO | Base de datos conectada correctamente
+2026-04-20 17:12:17 | INFO | Base de datos conectada correctamente
+2026-04-20 17:12:17 | INFO | HotelService inicializado correctamente
+2026-04-20 17:12:17 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:12:17 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:12:17 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:12:25 | INFO | Huésped registrado: HSP-9E0D07C3 - Robot Test
+2026-04-20 17:12:29 | INFO | Base de datos conectada correctamente
+2026-04-20 17:12:29 | INFO | Base de datos conectada correctamente
+2026-04-20 17:12:29 | INFO | HotelService inicializado correctamente
+2026-04-20 17:12:29 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:12:29 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:12:29 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:12:29 | INFO | Huésped registrado: HSP-09D7B736 - Flujo Completo
+2026-04-20 17:12:37 | INFO | Check-in exitoso - Reserva: RES-11DE0B6F | Hab: 101 | Huésped: HSP-09D7B736
+2026-04-20 17:12:42 | INFO | Check-out exitoso - Factura: FAC-43558AAF | Hab: 101
+2026-04-20 17:16:09 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:17:00 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:18:01 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:18:03 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:18:04 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:18:19 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:18:19 | INFO | Base de datos conectada correctamente
+2026-04-20 17:18:19 | INFO | Base de datos conectada correctamente
+2026-04-20 17:18:19 | INFO | HotelService inicializado correctamente
+2026-04-20 17:18:20 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:18:20 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:18:20 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:18:27 | INFO | Huésped registrado: HSP-4AA57BA3 - Robot Test
+2026-04-20 17:18:28 | INFO | Base de datos conectada correctamente
+2026-04-20 17:18:28 | INFO | Base de datos conectada correctamente
+2026-04-20 17:18:28 | INFO | HotelService inicializado correctamente
+2026-04-20 17:18:29 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:18:29 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:18:29 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:18:29 | INFO | Huésped registrado: HSP-E3590A6F - Flujo Completo
+2026-04-20 17:18:34 | INFO | Check-in exitoso - Reserva: RES-8CFBB398 | Hab: 101 | Huésped: HSP-E3590A6F
+2026-04-20 17:18:37 | INFO | Check-out exitoso - Factura: FAC-1E71F1AB | Hab: 101
+2026-04-20 17:19:03 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:19:03 | INFO | Base de datos conectada correctamente
+2026-04-20 17:19:03 | INFO | HotelService inicializado correctamente
+2026-04-20 17:19:03 | WARNING | Habitación 101 ya existe
+2026-04-20 17:19:03 | WARNING | Habitación 102 ya existe
+2026-04-20 17:19:03 | WARNING | Habitación 103 ya existe
+2026-04-20 17:21:53 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:22:06 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:25:05 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:25:09 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:25:12 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:25:12 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:25:48 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:25:49 | INFO | Base de datos conectada correctamente
+2026-04-20 17:25:49 | INFO | Base de datos conectada correctamente
+2026-04-20 17:25:49 | INFO | HotelService inicializado correctamente
+2026-04-20 17:25:49 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:25:49 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:25:49 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:25:50 | INFO | Base de datos conectada correctamente
+2026-04-20 17:25:50 | INFO | Base de datos conectada correctamente
+2026-04-20 17:25:50 | INFO | HotelService inicializado correctamente
+2026-04-20 17:25:50 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:25:50 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:25:50 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:25:57 | INFO | Huésped registrado: HSP-3AD9FB9A - Robot Test
+2026-04-20 17:25:58 | INFO | Base de datos conectada correctamente
+2026-04-20 17:25:58 | INFO | Base de datos conectada correctamente
+2026-04-20 17:25:58 | INFO | HotelService inicializado correctamente
+2026-04-20 17:25:59 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:25:59 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:25:59 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:25:59 | INFO | Huésped registrado: HSP-899F9F83 - Flujo Completo
+2026-04-20 17:26:04 | INFO | Check-in exitoso - Reserva: RES-51682B35 | Hab: 101 | Huésped: HSP-899F9F83
+2026-04-20 17:26:08 | INFO | Check-out exitoso - Factura: FAC-58B6B8FE | Hab: 101
+2026-04-20 17:26:09 | INFO | Base de datos conectada correctamente
+2026-04-20 17:26:09 | INFO | Base de datos conectada correctamente
+2026-04-20 17:26:09 | INFO | HotelService inicializado correctamente
+2026-04-20 17:26:09 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:26:09 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:26:09 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:26:11 | INFO | Base de datos conectada correctamente
+2026-04-20 17:26:11 | INFO | Base de datos conectada correctamente
+2026-04-20 17:26:11 | INFO | HotelService inicializado correctamente
+2026-04-20 17:26:11 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:26:11 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:26:11 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:26:13 | INFO | Base de datos conectada correctamente
+2026-04-20 17:26:13 | INFO | Base de datos conectada correctamente
+2026-04-20 17:26:13 | INFO | HotelService inicializado correctamente
+2026-04-20 17:26:13 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:26:13 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:26:13 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:26:15 | INFO | Base de datos conectada correctamente
+2026-04-20 17:26:15 | INFO | Base de datos conectada correctamente
+2026-04-20 17:26:15 | INFO | HotelService inicializado correctamente
+2026-04-20 17:26:15 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:26:15 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:26:15 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:26:16 | INFO | Base de datos conectada correctamente
+2026-04-20 17:26:16 | INFO | Base de datos conectada correctamente
+2026-04-20 17:26:16 | INFO | HotelService inicializado correctamente
+2026-04-20 17:26:16 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:26:16 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:26:16 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:27:05 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:27:06 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:06 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:06 | INFO | HotelService inicializado correctamente
+2026-04-20 17:27:06 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:27:06 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:27:06 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:27:07 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:07 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:07 | INFO | HotelService inicializado correctamente
+2026-04-20 17:27:07 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:27:07 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:27:07 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:27:15 | INFO | Huésped registrado: HSP-D2FAFC5C - Robot Test
+2026-04-20 17:27:16 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:16 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:16 | INFO | HotelService inicializado correctamente
+2026-04-20 17:27:16 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:27:16 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:27:16 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:27:17 | INFO | Huésped registrado: HSP-494CAB4B - Flujo Completo
+2026-04-20 17:27:22 | INFO | Check-in exitoso - Reserva: RES-9AA30A76 | Hab: 101 | Huésped: HSP-494CAB4B
+2026-04-20 17:27:25 | INFO | Check-out exitoso - Factura: FAC-76A0DA80 | Hab: 101
+2026-04-20 17:27:26 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:26 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:26 | INFO | HotelService inicializado correctamente
+2026-04-20 17:27:26 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:27:26 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:27:26 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:27:28 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:28 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:28 | INFO | HotelService inicializado correctamente
+2026-04-20 17:27:28 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:27:28 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:27:28 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:27:30 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:30 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:30 | INFO | HotelService inicializado correctamente
+2026-04-20 17:27:30 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:27:30 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:27:30 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:27:32 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:32 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:32 | INFO | HotelService inicializado correctamente
+2026-04-20 17:27:32 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:27:32 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:27:32 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:27:34 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:34 | INFO | Base de datos conectada correctamente
+2026-04-20 17:27:34 | INFO | HotelService inicializado correctamente
+2026-04-20 17:27:34 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:27:34 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:27:34 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:30:15 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:30:15 | INFO | Base de datos conectada correctamente
+2026-04-20 17:30:15 | INFO | HotelService inicializado correctamente
+2026-04-20 17:30:15 | WARNING | Habitación 101 ya existe
+2026-04-20 17:30:15 | WARNING | Habitación 102 ya existe
+2026-04-20 17:30:15 | WARNING | Habitación 103 ya existe
+2026-04-20 17:38:39 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:38:55 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:38:56 | INFO | Base de datos conectada correctamente
+2026-04-20 17:38:56 | INFO | Base de datos conectada correctamente
+2026-04-20 17:38:56 | INFO | HotelService inicializado correctamente
+2026-04-20 17:38:56 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:38:56 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:38:56 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:38:57 | INFO | Base de datos conectada correctamente
+2026-04-20 17:38:57 | INFO | Base de datos conectada correctamente
+2026-04-20 17:38:57 | INFO | HotelService inicializado correctamente
+2026-04-20 17:38:57 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:38:57 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:38:57 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:39:04 | INFO | Huésped registrado: HSP-71E9179B - Robot Test
+2026-04-20 17:39:06 | INFO | Base de datos conectada correctamente
+2026-04-20 17:39:06 | INFO | Base de datos conectada correctamente
+2026-04-20 17:39:06 | INFO | HotelService inicializado correctamente
+2026-04-20 17:39:06 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:39:06 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:39:06 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:39:06 | INFO | Huésped registrado: HSP-6F1D97EF - Flujo Completo
+2026-04-20 17:39:11 | INFO | Check-in exitoso - Reserva: RES-C8350612 | Hab: 101 | Huésped: HSP-6F1D97EF
+2026-04-20 17:39:15 | INFO | Check-out exitoso - Factura: FAC-CB83FC7A | Hab: 101
+2026-04-20 17:39:16 | INFO | Base de datos conectada correctamente
+2026-04-20 17:39:16 | INFO | Base de datos conectada correctamente
+2026-04-20 17:39:16 | INFO | HotelService inicializado correctamente
+2026-04-20 17:39:16 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:39:16 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:39:16 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:39:21 | INFO | Base de datos conectada correctamente
+2026-04-20 17:39:21 | INFO | Base de datos conectada correctamente
+2026-04-20 17:39:21 | INFO | HotelService inicializado correctamente
+2026-04-20 17:39:21 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:39:21 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:39:21 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:39:25 | INFO | Base de datos conectada correctamente
+2026-04-20 17:39:25 | INFO | Base de datos conectada correctamente
+2026-04-20 17:39:25 | INFO | HotelService inicializado correctamente
+2026-04-20 17:39:25 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:39:25 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:39:25 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:39:30 | INFO | Base de datos conectada correctamente
+2026-04-20 17:39:30 | INFO | Base de datos conectada correctamente
+2026-04-20 17:39:30 | INFO | HotelService inicializado correctamente
+2026-04-20 17:39:30 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:39:30 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:39:30 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:39:33 | INFO | Base de datos conectada correctamente
+2026-04-20 17:39:33 | INFO | Base de datos conectada correctamente
+2026-04-20 17:39:33 | INFO | HotelService inicializado correctamente
+2026-04-20 17:39:33 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:39:33 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:39:33 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:44:55 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:46:51 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:47:32 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:47:36 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:47:49 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:47:49 | INFO | Base de datos conectada correctamente
+2026-04-20 17:47:49 | INFO | Base de datos conectada correctamente
+2026-04-20 17:47:49 | INFO | HotelService inicializado correctamente
+2026-04-20 17:47:50 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:47:50 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:47:50 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:47:51 | INFO | Base de datos conectada correctamente
+2026-04-20 17:47:51 | INFO | Base de datos conectada correctamente
+2026-04-20 17:47:51 | INFO | HotelService inicializado correctamente
+2026-04-20 17:47:51 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:47:51 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:47:51 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:47:58 | INFO | Huésped registrado: HSP-CDF4ED8E - Robot Test
+2026-04-20 17:47:59 | INFO | Base de datos conectada correctamente
+2026-04-20 17:47:59 | INFO | Base de datos conectada correctamente
+2026-04-20 17:47:59 | INFO | HotelService inicializado correctamente
+2026-04-20 17:47:59 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:47:59 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:47:59 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:47:59 | INFO | Huésped registrado: HSP-AE3D583E - Flujo Completo
+2026-04-20 17:48:10 | INFO | Check-in exitoso - Reserva: RES-5CA47A24 | Hab: 101 | Huésped: HSP-AE3D583E
+2026-04-20 17:48:16 | INFO | Check-out exitoso - Factura: FAC-F49BCF40 | Hab: 101
+2026-04-20 17:48:19 | INFO | Base de datos conectada correctamente
+2026-04-20 17:48:19 | INFO | Base de datos conectada correctamente
+2026-04-20 17:48:19 | INFO | HotelService inicializado correctamente
+2026-04-20 17:48:19 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:48:19 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:48:19 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:48:23 | INFO | Base de datos conectada correctamente
+2026-04-20 17:48:23 | INFO | Base de datos conectada correctamente
+2026-04-20 17:48:23 | INFO | HotelService inicializado correctamente
+2026-04-20 17:48:23 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:48:23 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:48:23 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:48:28 | INFO | Base de datos conectada correctamente
+2026-04-20 17:48:28 | INFO | Base de datos conectada correctamente
+2026-04-20 17:48:28 | INFO | HotelService inicializado correctamente
+2026-04-20 17:48:28 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:48:28 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:48:28 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:48:32 | INFO | Base de datos conectada correctamente
+2026-04-20 17:48:32 | INFO | Base de datos conectada correctamente
+2026-04-20 17:48:32 | INFO | HotelService inicializado correctamente
+2026-04-20 17:48:32 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:48:33 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:48:33 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:48:35 | INFO | Base de datos conectada correctamente
+2026-04-20 17:48:35 | INFO | Base de datos conectada correctamente
+2026-04-20 17:48:35 | INFO | HotelService inicializado correctamente
+2026-04-20 17:48:36 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:48:36 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:48:36 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:49:14 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:49:19 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:49:34 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:49:35 | INFO | Base de datos conectada correctamente
+2026-04-20 17:49:35 | INFO | Base de datos conectada correctamente
+2026-04-20 17:49:35 | INFO | HotelService inicializado correctamente
+2026-04-20 17:49:35 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:49:35 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:49:35 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:49:37 | INFO | Base de datos conectada correctamente
+2026-04-20 17:49:37 | INFO | Base de datos conectada correctamente
+2026-04-20 17:49:37 | INFO | HotelService inicializado correctamente
+2026-04-20 17:49:37 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:49:37 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:49:37 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:49:44 | INFO | Huésped registrado: HSP-718C2C5A - Robot Test
+2026-04-20 17:49:45 | INFO | Base de datos conectada correctamente
+2026-04-20 17:49:45 | INFO | Base de datos conectada correctamente
+2026-04-20 17:49:45 | INFO | HotelService inicializado correctamente
+2026-04-20 17:49:45 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:49:45 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:49:45 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:49:46 | INFO | Huésped registrado: HSP-7107A8E4 - Flujo Completo
+2026-04-20 17:49:56 | INFO | Check-in exitoso - Reserva: RES-8D8EA613 | Hab: 101 | Huésped: HSP-7107A8E4
+2026-04-20 17:50:03 | INFO | Check-out exitoso - Factura: FAC-5346FAE2 | Hab: 101
+2026-04-20 17:50:05 | INFO | Base de datos conectada correctamente
+2026-04-20 17:50:05 | INFO | Base de datos conectada correctamente
+2026-04-20 17:50:05 | INFO | HotelService inicializado correctamente
+2026-04-20 17:50:05 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:50:05 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:50:05 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:50:10 | INFO | Base de datos conectada correctamente
+2026-04-20 17:50:10 | INFO | Base de datos conectada correctamente
+2026-04-20 17:50:10 | INFO | HotelService inicializado correctamente
+2026-04-20 17:50:10 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:50:10 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:50:10 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:50:14 | INFO | Base de datos conectada correctamente
+2026-04-20 17:50:14 | INFO | Base de datos conectada correctamente
+2026-04-20 17:50:14 | INFO | HotelService inicializado correctamente
+2026-04-20 17:50:14 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:50:14 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:50:14 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:50:18 | INFO | Base de datos conectada correctamente
+2026-04-20 17:50:18 | INFO | Base de datos conectada correctamente
+2026-04-20 17:50:18 | INFO | HotelService inicializado correctamente
+2026-04-20 17:50:18 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:50:19 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:50:19 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:50:21 | INFO | Base de datos conectada correctamente
+2026-04-20 17:50:21 | INFO | Base de datos conectada correctamente
+2026-04-20 17:50:21 | INFO | HotelService inicializado correctamente
+2026-04-20 17:50:21 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:50:21 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:50:22 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:55:53 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:55:58 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:55:59 | INFO | Base de datos conectada correctamente
+2026-04-20 17:55:59 | INFO | Base de datos conectada correctamente
+2026-04-20 17:55:59 | INFO | HotelService inicializado correctamente
+2026-04-20 17:55:59 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:55:59 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:55:59 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:56:00 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:00 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:00 | INFO | HotelService inicializado correctamente
+2026-04-20 17:56:00 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:56:00 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:56:00 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:56:07 | INFO | Huésped registrado: HSP-CC2CD0DD - Robot Test
+2026-04-20 17:56:08 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:08 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:08 | INFO | HotelService inicializado correctamente
+2026-04-20 17:56:08 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:56:08 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:56:08 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:56:08 | INFO | Huésped registrado: HSP-E21D9F95 - Flujo Completo
+2026-04-20 17:56:19 | INFO | Check-in exitoso - Reserva: RES-1719202C | Hab: 101 | Huésped: HSP-E21D9F95
+2026-04-20 17:56:25 | INFO | Check-out exitoso - Factura: FAC-9C49EC33 | Hab: 101
+2026-04-20 17:56:27 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:27 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:27 | INFO | HotelService inicializado correctamente
+2026-04-20 17:56:28 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:56:28 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:56:28 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:56:35 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:35 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:35 | INFO | HotelService inicializado correctamente
+2026-04-20 17:56:35 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:56:35 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:56:35 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:56:42 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:42 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:42 | INFO | HotelService inicializado correctamente
+2026-04-20 17:56:42 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:56:42 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:56:42 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:56:49 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:49 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:49 | INFO | HotelService inicializado correctamente
+2026-04-20 17:56:49 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:56:49 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:56:49 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:56:56 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:56 | INFO | Base de datos conectada correctamente
+2026-04-20 17:56:56 | INFO | HotelService inicializado correctamente
+2026-04-20 17:56:56 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:56:57 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:56:57 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:57:12 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:59:27 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-20 17:59:28 | INFO | Base de datos conectada correctamente
+2026-04-20 17:59:28 | INFO | Base de datos conectada correctamente
+2026-04-20 17:59:28 | INFO | HotelService inicializado correctamente
+2026-04-20 17:59:28 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:59:28 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:59:28 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:59:29 | INFO | Base de datos conectada correctamente
+2026-04-20 17:59:29 | INFO | Base de datos conectada correctamente
+2026-04-20 17:59:29 | INFO | HotelService inicializado correctamente
+2026-04-20 17:59:29 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:59:29 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:59:29 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:59:36 | INFO | Huésped registrado: HSP-AB305F27 - Robot Test
+2026-04-20 17:59:37 | INFO | Base de datos conectada correctamente
+2026-04-20 17:59:37 | INFO | Base de datos conectada correctamente
+2026-04-20 17:59:37 | INFO | HotelService inicializado correctamente
+2026-04-20 17:59:37 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:59:37 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:59:37 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 17:59:37 | INFO | Huésped registrado: HSP-E8135BAA - Flujo Completo
+2026-04-20 17:59:47 | INFO | Check-in exitoso - Reserva: RES-2231F1D1 | Hab: 101 | Huésped: HSP-E8135BAA
+2026-04-20 17:59:54 | INFO | Check-out exitoso - Factura: FAC-22D83641 | Hab: 101
+2026-04-20 17:59:56 | INFO | Base de datos conectada correctamente
+2026-04-20 17:59:56 | INFO | Base de datos conectada correctamente
+2026-04-20 17:59:56 | INFO | HotelService inicializado correctamente
+2026-04-20 17:59:56 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 17:59:57 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 17:59:57 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 18:00:04 | INFO | Base de datos conectada correctamente
+2026-04-20 18:00:04 | INFO | Base de datos conectada correctamente
+2026-04-20 18:00:04 | INFO | HotelService inicializado correctamente
+2026-04-20 18:00:04 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 18:00:04 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 18:00:04 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 18:00:11 | INFO | Base de datos conectada correctamente
+2026-04-20 18:00:11 | INFO | Base de datos conectada correctamente
+2026-04-20 18:00:11 | INFO | HotelService inicializado correctamente
+2026-04-20 18:00:11 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 18:00:11 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 18:00:11 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 18:00:18 | INFO | Base de datos conectada correctamente
+2026-04-20 18:00:18 | INFO | Base de datos conectada correctamente
+2026-04-20 18:00:18 | INFO | HotelService inicializado correctamente
+2026-04-20 18:00:18 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 18:00:18 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 18:00:18 | INFO | Habitación 103 agregada exitosamente
+2026-04-20 18:00:25 | INFO | Base de datos conectada correctamente
+2026-04-20 18:00:25 | INFO | Base de datos conectada correctamente
+2026-04-20 18:00:25 | INFO | HotelService inicializado correctamente
+2026-04-20 18:00:25 | INFO | Habitación 101 agregada exitosamente
+2026-04-20 18:00:26 | INFO | Habitación 102 agregada exitosamente
+2026-04-20 18:00:26 | INFO | Habitación 103 agregada exitosamente

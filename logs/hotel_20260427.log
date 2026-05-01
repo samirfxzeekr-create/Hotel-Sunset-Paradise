@@ -1,0 +1,54 @@
+2026-04-27 14:07:24 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-27 14:07:26 | INFO | Base de datos conectada correctamente
+2026-04-27 14:07:26 | INFO | HotelService inicializado correctamente
+2026-04-27 14:07:26 | INFO | Habitación 101 agregada exitosamente
+2026-04-27 14:07:26 | INFO | Habitación 102 agregada exitosamente
+2026-04-27 14:07:26 | INFO | Habitación 103 agregada exitosamente
+2026-04-27 14:15:51 | INFO | Huésped registrado: HSP-F7F3E72E - Samir Farusso Macuase Velasquez
+2026-04-27 14:18:53 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-27 14:18:54 | INFO | Base de datos conectada correctamente
+2026-04-27 14:18:54 | INFO | HotelService inicializado correctamente
+2026-04-27 14:18:54 | INFO | Habitación 101 agregada exitosamente
+2026-04-27 14:18:54 | INFO | Habitación 102 agregada exitosamente
+2026-04-27 14:18:54 | INFO | Habitación 103 agregada exitosamente
+2026-04-27 14:22:26 | INFO | Huésped registrado: HSP-5B292C18 - sebastian fernando montera guituierres
+2026-04-27 14:24:00 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-27 14:24:01 | INFO | Base de datos conectada correctamente
+2026-04-27 14:24:01 | INFO | HotelService inicializado correctamente
+2026-04-27 14:24:01 | INFO | Habitación 101 agregada exitosamente
+2026-04-27 14:24:01 | INFO | Habitación 102 agregada exitosamente
+2026-04-27 14:24:01 | INFO | Habitación 103 agregada exitosamente
+2026-04-27 14:24:41 | INFO | Huésped registrado: HSP-5018D395 - sebastian yatra guiterrez quiñones
+2026-04-27 14:25:23 | INFO | Check-in exitoso - Reserva: RES-607D9115 | Hab: 101 | Huésped: HSP-5018D395
+2026-04-27 14:25:31 | INFO | Check-out exitoso - Factura: FAC-9901886A | Hab: 101
+2026-04-27 14:45:53 | WARNING | Check-out fallido: habitación 103 no está ocupada
+2026-04-27 14:46:10 | WARNING | Check-out fallido: habitación 102 no está ocupada
+2026-04-27 14:56:45 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-27 14:56:45 | INFO | Base de datos conectada correctamente
+2026-04-27 14:56:45 | INFO | HotelService inicializado correctamente
+2026-04-27 14:56:45 | INFO | Habitación 101 agregada exitosamente
+2026-04-27 14:56:45 | INFO | Habitación 102 agregada exitosamente
+2026-04-27 14:56:45 | INFO | Habitación 103 agregada exitosamente
+2026-04-27 14:57:12 | INFO | Huésped registrado: HSP-621B6CFA - sdfsdfsdf sdgfsdfsdfsdf
+2026-04-27 14:57:56 | WARNING | Check-out fallido: habitación 101 no está ocupada
+2026-04-27 14:58:17 | WARNING | Check-out fallido: habitación 101 no está ocupada
+2026-04-27 14:58:27 | WARNING | Check-out fallido: habitación 101 no está ocupada
+2026-04-27 14:58:38 | WARNING | Check-out fallido: habitación 102 no está ocupada
+2026-04-27 14:58:44 | WARNING | Check-out fallido: habitación 103 no está ocupada
+2026-04-27 14:58:51 | INFO | Check-in exitoso - Reserva: RES-B98F60DE | Hab: 101 | Huésped: HSP-621B6CFA
+2026-04-27 15:00:52 | INFO | Check-out exitoso - Factura: FAC-A9276C6B | Hab: 101
+2026-04-27 15:04:20 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-27 15:04:20 | INFO | Base de datos conectada correctamente
+2026-04-27 15:04:20 | INFO | HotelService inicializado correctamente
+2026-04-27 15:04:20 | WARNING | Habitación 101 ya existe
+2026-04-27 15:04:20 | WARNING | Habitación 102 ya existe
+2026-04-27 15:04:20 | WARNING | Habitación 103 ya existe
+2026-04-27 15:04:53 | INFO | Logger configurado correctamente - Sistema Hotel MSA iniciado
+2026-04-27 15:04:53 | INFO | Base de datos conectada correctamente
+2026-04-27 15:04:53 | INFO | HotelService inicializado correctamente
+2026-04-27 15:04:53 | INFO | Habitación 101 agregada exitosamente
+2026-04-27 15:04:53 | INFO | Habitación 102 agregada exitosamente
+2026-04-27 15:04:53 | INFO | Habitación 103 agregada exitosamente
+2026-04-27 15:05:36 | INFO | Huésped registrado: HSP-F24FFE24 - sdfsdgsdg afdhadfgad
+2026-04-27 15:06:01 | INFO | Check-in exitoso - Reserva: RES-2C68A5FC | Hab: 103 | Huésped: HSP-F24FFE24
+2026-04-27 15:06:19 | INFO | Check-out exitoso - Factura: FAC-BBFEF488 | Hab: 103
